@@ -1,5 +1,4 @@
 "use server";
-
-export async function ping(formData: FormData) {
-  return "ok";
+export async function ping(formData: FormData): Promise<void> {
+  // do nothing
 }
